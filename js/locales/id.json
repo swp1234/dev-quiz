@@ -1,1 +1,47 @@
-{"common":{"skip":"Ke kuis","language":"Bahasa","back":"Alat DopaBrain"},"app":{"title":"Kuis Pengembang","subtitle":"Sepuluh soal kode yang dapat diulang untuk latihan singkat.","boundaryTitle":"Batas latihan","boundary":"Ini bukan sertifikasi, penilaian rekrutmen, atau peringkat populasi. Hasil hanya menjelaskan sesi sepuluh soal ini.","fact1":"Soal dan urutan dibuat tetap agar percobaan dapat dibandingkan.","fact2":"Jawaban dan hasil tetap di browser ini dan tidak dikirim ke analitik.","fact3":"Iklan resmi hanya dapat diminta setelah selesai dan tidak pernah mengubah hasil."},"start":{"button":"Mulai 10 soal"},"quiz":{"progress":"Soal {current} dari {total}","choose":"Pilih jawaban yang melengkapi atau menjelaskan kode.","correct":"Benar.","incorrect":"Belum tepat. Jawaban: {answer}","next":"Berikutnya","finish":"Lihat hasil"},"result":{"title":"Latihan selesai","summary":"{correct} dari {total} benar","boundary":"Angka ini adalah umpan balik lokal, bukan tingkat profesional.","retry":"Coba lagi","share":"Bagikan latihan"},"share":{"text":"Coba kuis pengembang sepuluh soal ini.","copied":"Tautan disalin"},"related":{"title":"Lanjut berlatih","typing":"Kecepatan mengetik","word":"Tebak kata"}}
+{
+  "common": {
+    "skip": "Ke kuis",
+    "language": "Bahasa",
+    "back": "Alat DopaBrain"
+  },
+  "app": {
+    "title": "Kuis Pengembang",
+    "subtitle": "Sepuluh soal kode yang dapat diulang untuk latihan singkat.",
+    "boundaryTitle": "Batas latihan",
+    "boundary": "Ini bukan sertifikasi, penilaian rekrutmen, atau peringkat populasi. Hasil hanya menjelaskan sesi sepuluh soal ini.",
+    "fact1": "Soal dan urutan dibuat tetap agar percobaan dapat dibandingkan.",
+    "fact2": "Jawaban dan hasil tetap di browser ini dan tidak dikirim ke analitik.",
+    "fact3": "Iklan resmi hanya dapat diminta setelah selesai dan tidak pernah mengubah hasil."
+  },
+  "start": {
+    "button": "Mulai 10 soal"
+  },
+  "quiz": {
+    "progress": "Soal {current} dari {total}",
+    "choose": "Pilih jawaban yang melengkapi atau menjelaskan kode.",
+    "correct": "Benar.",
+    "incorrect": "Belum tepat. Jawaban: {answer}",
+    "next": "Berikutnya",
+    "finish": "Lihat hasil"
+  },
+  "result": {
+    "title": "Latihan selesai",
+    "summary": "{correct} dari {total} benar",
+    "boundary": "Angka ini adalah umpan balik lokal, bukan tingkat profesional.",
+    "retry": "Coba lagi",
+    "share": "Bagikan latihan"
+  },
+  "share": {
+    "text": "Coba kuis pengembang sepuluh soal ini.",
+    "copied": "Tautan disalin"
+  },
+  "related": {
+    "title": "Lanjut berlatih",
+    "typing": "Kecepatan mengetik",
+    "word": "Tebak kata"
+  },
+  "head": {
+    "title": "Kuis Developer | DopaBrain",
+    "description": "Kuis coding & IT. Gratis di browser, tanpa mendaftar."
+  }
+}

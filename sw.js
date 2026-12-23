@@ -1,4 +1,4 @@
-const CACHE='dev-quiz-v3-brain-theme',SCOPE='/dev-quiz/';
+const CACHE='dev-quiz-v4-brain-theme',SCOPE='/dev-quiz/';
 const ASSETS=[SCOPE,`${SCOPE}index.html`,`${SCOPE}css/style.css`,`${SCOPE}js/i18n.js`,`${SCOPE}js/data.js`,`${SCOPE}js/app.js`,`${SCOPE}manifest.json`,`${SCOPE}icon-192.svg`,`${SCOPE}icon-512.svg`,...['ko','en','ja','es','pt','zh','id','tr','de','fr','hi','ru'].map(l=>`${SCOPE}js/locales/${l}.json`)];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(names=>Promise.all(names.filter(n=>n.startsWith('dev-quiz-')&&n!==CACHE).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));

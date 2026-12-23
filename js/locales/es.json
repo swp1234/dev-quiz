@@ -1,1 +1,47 @@
-{"common":{"skip":"Ir al quiz","language":"Idioma","back":"Herramientas DopaBrain"},"app":{"title":"Quiz para desarrolladores","subtitle":"Diez preguntas de código reproducibles para una práctica breve.","boundaryTitle":"Límite de la práctica","boundary":"No es una certificación, evaluación laboral ni clasificación. El resultado solo describe esta ronda de diez preguntas.","fact1":"Las preguntas y el orden son fijos para comparar intentos.","fact2":"Las respuestas y el resultado permanecen en este navegador y no se envían a analítica.","fact3":"Solo se puede solicitar un anuncio oficial al terminar y nunca cambia el resultado."},"start":{"button":"Empezar 10 preguntas"},"quiz":{"progress":"Pregunta {current} de {total}","choose":"Elige la respuesta que completa o describe el código.","correct":"Correcto.","incorrect":"No es correcto. Respuesta: {answer}","next":"Siguiente","finish":"Ver resultado"},"result":{"title":"Práctica completada","summary":"{correct} de {total} correctas","boundary":"Este número es información local, no un nivel profesional.","retry":"Repetir","share":"Compartir práctica"},"share":{"text":"Prueba este quiz de diez preguntas para desarrolladores.","copied":"Enlace copiado"},"related":{"title":"Seguir practicando","typing":"Velocidad de escritura","word":"Adivina la palabra"}}
+{
+  "common": {
+    "skip": "Ir al quiz",
+    "language": "Idioma",
+    "back": "Herramientas DopaBrain"
+  },
+  "app": {
+    "title": "Quiz para desarrolladores",
+    "subtitle": "Diez preguntas de código reproducibles para una práctica breve.",
+    "boundaryTitle": "Límite de la práctica",
+    "boundary": "No es una certificación, evaluación laboral ni clasificación. El resultado solo describe esta ronda de diez preguntas.",
+    "fact1": "Las preguntas y el orden son fijos para comparar intentos.",
+    "fact2": "Las respuestas y el resultado permanecen en este navegador y no se envían a analítica.",
+    "fact3": "Solo se puede solicitar un anuncio oficial al terminar y nunca cambia el resultado."
+  },
+  "start": {
+    "button": "Empezar 10 preguntas"
+  },
+  "quiz": {
+    "progress": "Pregunta {current} de {total}",
+    "choose": "Elige la respuesta que completa o describe el código.",
+    "correct": "Correcto.",
+    "incorrect": "No es correcto. Respuesta: {answer}",
+    "next": "Siguiente",
+    "finish": "Ver resultado"
+  },
+  "result": {
+    "title": "Práctica completada",
+    "summary": "{correct} de {total} correctas",
+    "boundary": "Este número es información local, no un nivel profesional.",
+    "retry": "Repetir",
+    "share": "Compartir práctica"
+  },
+  "share": {
+    "text": "Prueba este quiz de diez preguntas para desarrolladores.",
+    "copied": "Enlace copiado"
+  },
+  "related": {
+    "title": "Seguir practicando",
+    "typing": "Velocidad de escritura",
+    "word": "Adivina la palabra"
+  },
+  "head": {
+    "title": "Quiz para Desarrolladores | DopaBrain",
+    "description": "Quiz de programación e IT. Gratis en tu navegador y sin registro."
+  }
+}

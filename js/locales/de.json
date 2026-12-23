@@ -1,1 +1,47 @@
-{"common":{"skip":"Zum Quiz","language":"Sprache","back":"DopaBrain-Werkzeuge"},"app":{"title":"Entwickler-Quiz","subtitle":"Zehn reproduzierbare Codefragen für eine kurze Übung.","boundaryTitle":"Grenze der Übung","boundary":"Dies ist keine Zertifizierung, Einstellungsprüfung oder Rangliste. Das Ergebnis beschreibt nur diesen Durchgang mit zehn Fragen.","fact1":"Fragen und Reihenfolge sind fest, damit Versuche vergleichbar sind.","fact2":"Antworten und Ergebnis bleiben in diesem Browser und werden nicht an Analytics gesendet.","fact3":"Eine offizielle Anzeige kann nur nach Abschluss angefordert werden und ändert nie das Ergebnis."},"start":{"button":"10 Fragen starten"},"quiz":{"progress":"Frage {current} von {total}","choose":"Wähle die Antwort, die den Code ergänzt oder beschreibt.","correct":"Richtig.","incorrect":"Nicht richtig. Antwort: {answer}","next":"Weiter","finish":"Ergebnis ansehen"},"result":{"title":"Übung abgeschlossen","summary":"{correct} von {total} richtig","boundary":"Diese Zahl ist lokales Feedback, keine berufliche Einstufung.","retry":"Noch einmal","share":"Übung teilen"},"share":{"text":"Probiere dieses Entwickler-Quiz mit zehn Fragen aus.","copied":"Link kopiert"},"related":{"title":"Weiter üben","typing":"Tippgeschwindigkeit","word":"Wort erraten"}}
+{
+  "common": {
+    "skip": "Zum Quiz",
+    "language": "Sprache",
+    "back": "DopaBrain-Werkzeuge"
+  },
+  "app": {
+    "title": "Entwickler-Quiz",
+    "subtitle": "Zehn reproduzierbare Codefragen für eine kurze Übung.",
+    "boundaryTitle": "Grenze der Übung",
+    "boundary": "Dies ist keine Zertifizierung, Einstellungsprüfung oder Rangliste. Das Ergebnis beschreibt nur diesen Durchgang mit zehn Fragen.",
+    "fact1": "Fragen und Reihenfolge sind fest, damit Versuche vergleichbar sind.",
+    "fact2": "Antworten und Ergebnis bleiben in diesem Browser und werden nicht an Analytics gesendet.",
+    "fact3": "Eine offizielle Anzeige kann nur nach Abschluss angefordert werden und ändert nie das Ergebnis."
+  },
+  "start": {
+    "button": "10 Fragen starten"
+  },
+  "quiz": {
+    "progress": "Frage {current} von {total}",
+    "choose": "Wähle die Antwort, die den Code ergänzt oder beschreibt.",
+    "correct": "Richtig.",
+    "incorrect": "Nicht richtig. Antwort: {answer}",
+    "next": "Weiter",
+    "finish": "Ergebnis ansehen"
+  },
+  "result": {
+    "title": "Übung abgeschlossen",
+    "summary": "{correct} von {total} richtig",
+    "boundary": "Diese Zahl ist lokales Feedback, keine berufliche Einstufung.",
+    "retry": "Noch einmal",
+    "share": "Übung teilen"
+  },
+  "share": {
+    "text": "Probiere dieses Entwickler-Quiz mit zehn Fragen aus.",
+    "copied": "Link kopiert"
+  },
+  "related": {
+    "title": "Weiter üben",
+    "typing": "Tippgeschwindigkeit",
+    "word": "Wort erraten"
+  },
+  "head": {
+    "title": "Entwickler-Quiz | DopaBrain",
+    "description": "Programmier- & IT-Quiz. Kostenlos im Browser, ohne Anmeldung."
+  }
+}

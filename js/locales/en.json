@@ -1,1 +1,47 @@
-{"common":{"skip":"Skip to quiz","language":"Language","back":"DopaBrain tools"},"app":{"title":"Developer Quiz","subtitle":"Ten reproducible coding questions for a short practice session.","boundaryTitle":"Practice boundary","boundary":"This is not a certification, hiring assessment or population ranking. The result describes only this ten-question run.","fact1":"Questions and order are fixed so attempts are comparable.","fact2":"Answers and results stay in this browser and are not sent to analytics.","fact3":"An official ad may be requested only after completion and never changes the result."},"start":{"button":"Start 10 questions"},"quiz":{"progress":"Question {current} of {total}","choose":"Choose the answer that completes or describes the code.","correct":"Correct.","incorrect":"Not quite. Correct answer: {answer}","next":"Next","finish":"See result"},"result":{"title":"Practice complete","summary":"{correct} of {total} correct","boundary":"This count is local feedback, not a professional skill level.","retry":"Try again","share":"Share practice"},"share":{"text":"Try this ten-question developer quiz.","copied":"Link copied"},"related":{"title":"Continue practicing","typing":"Typing Speed","word":"Word Guess"}}
+{
+  "common": {
+    "skip": "Skip to quiz",
+    "language": "Language",
+    "back": "DopaBrain tools"
+  },
+  "app": {
+    "title": "Developer Quiz",
+    "subtitle": "Ten reproducible coding questions for a short practice session.",
+    "boundaryTitle": "Practice boundary",
+    "boundary": "This is not a certification, hiring assessment or population ranking. The result describes only this ten-question run.",
+    "fact1": "Questions and order are fixed so attempts are comparable.",
+    "fact2": "Answers and results stay in this browser and are not sent to analytics.",
+    "fact3": "An official ad may be requested only after completion and never changes the result."
+  },
+  "start": {
+    "button": "Start 10 questions"
+  },
+  "quiz": {
+    "progress": "Question {current} of {total}",
+    "choose": "Choose the answer that completes or describes the code.",
+    "correct": "Correct.",
+    "incorrect": "Not quite. Correct answer: {answer}",
+    "next": "Next",
+    "finish": "See result"
+  },
+  "result": {
+    "title": "Practice complete",
+    "summary": "{correct} of {total} correct",
+    "boundary": "This count is local feedback, not a professional skill level.",
+    "retry": "Try again",
+    "share": "Share practice"
+  },
+  "share": {
+    "text": "Try this ten-question developer quiz.",
+    "copied": "Link copied"
+  },
+  "related": {
+    "title": "Continue practicing",
+    "typing": "Typing Speed",
+    "word": "Word Guess"
+  },
+  "head": {
+    "title": "Developer Quiz - 10 Coding Practice Questions | DopaBrain",
+    "description": "Practice ten reproducible programming questions covering JavaScript, Python, SQL, HTML, CSS, algorithms, Git and HTTP."
+  }
+}

@@ -1,1 +1,47 @@
-{"common":{"skip":"跳到测验","language":"语言","back":"DopaBrain 工具"},"app":{"title":"开发者测验","subtitle":"用十道可复现的编程题进行一次短练习。","boundaryTitle":"练习边界","boundary":"这不是认证、招聘评估或人群排名。结果只描述本次十题练习。","fact1":"题目和顺序固定，便于比较不同尝试。","fact2":"答案和结果仅保留在此浏览器，不发送到分析事件。","fact3":"官方广告只可能在完成后请求，且不会改变结果。"},"start":{"button":"开始十道题"},"quiz":{"progress":"第 {current} 题，共 {total} 题","choose":"选择能补全或描述代码的答案。","correct":"回答正确。","incorrect":"回答不正确。正确答案：{answer}","next":"下一题","finish":"查看结果"},"result":{"title":"练习完成","summary":"答对 {correct} / {total}","boundary":"此数字是本地反馈，不代表专业能力等级。","retry":"再试一次","share":"分享练习"},"share":{"text":"试试这个十题开发者测验。","copied":"链接已复制"},"related":{"title":"继续练习","typing":"打字速度","word":"猜单词"}}
+{
+  "common": {
+    "skip": "跳到测验",
+    "language": "语言",
+    "back": "DopaBrain 工具"
+  },
+  "app": {
+    "title": "开发者测验",
+    "subtitle": "用十道可复现的编程题进行一次短练习。",
+    "boundaryTitle": "练习边界",
+    "boundary": "这不是认证、招聘评估或人群排名。结果只描述本次十题练习。",
+    "fact1": "题目和顺序固定，便于比较不同尝试。",
+    "fact2": "答案和结果仅保留在此浏览器，不发送到分析事件。",
+    "fact3": "官方广告只可能在完成后请求，且不会改变结果。"
+  },
+  "start": {
+    "button": "开始十道题"
+  },
+  "quiz": {
+    "progress": "第 {current} 题，共 {total} 题",
+    "choose": "选择能补全或描述代码的答案。",
+    "correct": "回答正确。",
+    "incorrect": "回答不正确。正确答案：{answer}",
+    "next": "下一题",
+    "finish": "查看结果"
+  },
+  "result": {
+    "title": "练习完成",
+    "summary": "答对 {correct} / {total}",
+    "boundary": "此数字是本地反馈，不代表专业能力等级。",
+    "retry": "再试一次",
+    "share": "分享练习"
+  },
+  "share": {
+    "text": "试试这个十题开发者测验。",
+    "copied": "链接已复制"
+  },
+  "related": {
+    "title": "继续练习",
+    "typing": "打字速度",
+    "word": "猜单词"
+  },
+  "head": {
+    "title": "开发者测验 | DopaBrain",
+    "description": "编程/IT专业测验。 无需注册，在浏览器中免费使用。"
+  }
+}

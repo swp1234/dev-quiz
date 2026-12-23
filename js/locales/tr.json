@@ -1,1 +1,47 @@
-{"common":{"skip":"Teste geç","language":"Dil","back":"DopaBrain araçları"},"app":{"title":"Geliştirici Testi","subtitle":"Kısa bir pratik için tekrarlanabilir on kodlama sorusu.","boundaryTitle":"Pratik sınırı","boundary":"Bu bir sertifika, işe alım değerlendirmesi veya sıralama değildir. Sonuç yalnızca bu on soruluk turu açıklar.","fact1":"Denemeleri karşılaştırmak için sorular ve sıra sabittir.","fact2":"Yanıtlar ve sonuç bu tarayıcıda kalır, analitiğe gönderilmez.","fact3":"Resmî reklam yalnızca tamamlandıktan sonra istenebilir ve sonucu değiştirmez."},"start":{"button":"10 soruya başla"},"quiz":{"progress":"{total} sorudan {current}.","choose":"Kodu tamamlayan veya açıklayan yanıtı seçin.","correct":"Doğru.","incorrect":"Doğru değil. Yanıt: {answer}","next":"Sonraki","finish":"Sonucu gör"},"result":{"title":"Pratik tamamlandı","summary":"{total} sorudan {correct} doğru","boundary":"Bu sayı yerel geri bildirimdir, profesyonel seviye değildir.","retry":"Tekrar dene","share":"Pratiği paylaş"},"share":{"text":"Bu on soruluk geliştirici testini deneyin.","copied":"Bağlantı kopyalandı"},"related":{"title":"Pratiğe devam et","typing":"Yazma hızı","word":"Kelime tahmini"}}
+{
+  "common": {
+    "skip": "Teste geç",
+    "language": "Dil",
+    "back": "DopaBrain araçları"
+  },
+  "app": {
+    "title": "Geliştirici Testi",
+    "subtitle": "Kısa bir pratik için tekrarlanabilir on kodlama sorusu.",
+    "boundaryTitle": "Pratik sınırı",
+    "boundary": "Bu bir sertifika, işe alım değerlendirmesi veya sıralama değildir. Sonuç yalnızca bu on soruluk turu açıklar.",
+    "fact1": "Denemeleri karşılaştırmak için sorular ve sıra sabittir.",
+    "fact2": "Yanıtlar ve sonuç bu tarayıcıda kalır, analitiğe gönderilmez.",
+    "fact3": "Resmî reklam yalnızca tamamlandıktan sonra istenebilir ve sonucu değiştirmez."
+  },
+  "start": {
+    "button": "10 soruya başla"
+  },
+  "quiz": {
+    "progress": "{total} sorudan {current}.",
+    "choose": "Kodu tamamlayan veya açıklayan yanıtı seçin.",
+    "correct": "Doğru.",
+    "incorrect": "Doğru değil. Yanıt: {answer}",
+    "next": "Sonraki",
+    "finish": "Sonucu gör"
+  },
+  "result": {
+    "title": "Pratik tamamlandı",
+    "summary": "{total} sorudan {correct} doğru",
+    "boundary": "Bu sayı yerel geri bildirimdir, profesyonel seviye değildir.",
+    "retry": "Tekrar dene",
+    "share": "Pratiği paylaş"
+  },
+  "share": {
+    "text": "Bu on soruluk geliştirici testini deneyin.",
+    "copied": "Bağlantı kopyalandı"
+  },
+  "related": {
+    "title": "Pratiğe devam et",
+    "typing": "Yazma hızı",
+    "word": "Kelime tahmini"
+  },
+  "head": {
+    "title": "Geliştirici Quizi | DopaBrain",
+    "description": "Kodlama ve BT quizi. Tarayıcıda ücretsiz, kayıt gerekmez."
+  }
+}

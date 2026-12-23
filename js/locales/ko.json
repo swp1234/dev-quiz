@@ -1,1 +1,47 @@
-{"common":{"skip":"퀴즈로 이동","language":"언어","back":"DopaBrain 도구"},"app":{"title":"개발자 퀴즈","subtitle":"재현 가능한 코딩 문제 10개로 짧게 연습합니다.","boundaryTitle":"연습 범위","boundary":"자격증, 채용 평가, 인구 순위가 아닙니다. 결과는 이번 10문항 풀이만 설명합니다.","fact1":"시도 간 비교를 위해 문제와 순서를 고정했습니다.","fact2":"답과 결과는 이 브라우저에만 남고 분석 이벤트로 보내지 않습니다.","fact3":"공식 광고는 완료 후에만 요청될 수 있으며 결과를 바꾸지 않습니다."},"start":{"button":"10문항 시작"},"quiz":{"progress":"{total}문항 중 {current}번","choose":"코드를 완성하거나 설명하는 답을 고르세요.","correct":"정답입니다.","incorrect":"아쉽습니다. 정답: {answer}","next":"다음","finish":"결과 보기"},"result":{"title":"연습 완료","summary":"{total}개 중 {correct}개 정답","boundary":"이 수치는 로컬 피드백이며 전문 역량 등급이 아닙니다.","retry":"다시 풀기","share":"연습 공유"},"share":{"text":"10문항 개발자 퀴즈를 풀어보세요.","copied":"링크 복사됨"},"related":{"title":"계속 연습하기","typing":"타이핑 속도","word":"단어 맞히기"}}
+{
+  "common": {
+    "skip": "퀴즈로 이동",
+    "language": "언어",
+    "back": "DopaBrain 도구"
+  },
+  "app": {
+    "title": "개발자 퀴즈",
+    "subtitle": "재현 가능한 코딩 문제 10개로 짧게 연습합니다.",
+    "boundaryTitle": "연습 범위",
+    "boundary": "자격증, 채용 평가, 인구 순위가 아닙니다. 결과는 이번 10문항 풀이만 설명합니다.",
+    "fact1": "시도 간 비교를 위해 문제와 순서를 고정했습니다.",
+    "fact2": "답과 결과는 이 브라우저에만 남고 분석 이벤트로 보내지 않습니다.",
+    "fact3": "공식 광고는 완료 후에만 요청될 수 있으며 결과를 바꾸지 않습니다."
+  },
+  "start": {
+    "button": "10문항 시작"
+  },
+  "quiz": {
+    "progress": "{total}문항 중 {current}번",
+    "choose": "코드를 완성하거나 설명하는 답을 고르세요.",
+    "correct": "정답입니다.",
+    "incorrect": "아쉽습니다. 정답: {answer}",
+    "next": "다음",
+    "finish": "결과 보기"
+  },
+  "result": {
+    "title": "연습 완료",
+    "summary": "{total}개 중 {correct}개 정답",
+    "boundary": "이 수치는 로컬 피드백이며 전문 역량 등급이 아닙니다.",
+    "retry": "다시 풀기",
+    "share": "연습 공유"
+  },
+  "share": {
+    "text": "10문항 개발자 퀴즈를 풀어보세요.",
+    "copied": "링크 복사됨"
+  },
+  "related": {
+    "title": "계속 연습하기",
+    "typing": "타이핑 속도",
+    "word": "단어 맞히기"
+  },
+  "head": {
+    "title": "개발자 퀴즈 | DopaBrain",
+    "description": "코딩 문제 10개로 하는 짧은 연습. 가입 없이 브라우저에서 무료로 이용할 수 있어요."
+  }
+}

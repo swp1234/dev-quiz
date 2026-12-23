@@ -1,1 +1,47 @@
-{"common":{"skip":"クイズへ移動","language":"言語","back":"DopaBrainツール"},"app":{"title":"開発者クイズ","subtitle":"再現可能な10問のコーディング問題で短く練習します。","boundaryTitle":"練習の範囲","boundary":"資格認定、採用評価、人口ランキングではありません。結果は今回の10問だけを示します。","fact1":"比較できるよう問題と順番は固定です。","fact2":"回答と結果はこのブラウザ内に残り、分析には送信されません。","fact3":"公式広告は完了後にのみ要求され、結果を変更しません。"},"start":{"button":"10問を始める"},"quiz":{"progress":"{total}問中{current}問","choose":"コードを完成または説明する答えを選んでください。","correct":"正解です。","incorrect":"不正解です。正解：{answer}","next":"次へ","finish":"結果を見る"},"result":{"title":"練習完了","summary":"{total}問中{correct}問正解","boundary":"この数はローカルなフィードバックで、職業能力の評価ではありません。","retry":"もう一度","share":"練習を共有"},"share":{"text":"10問の開発者クイズを試してください。","copied":"リンクをコピーしました"},"related":{"title":"練習を続ける","typing":"タイピング速度","word":"単語当て"}}
+{
+  "common": {
+    "skip": "クイズへ移動",
+    "language": "言語",
+    "back": "DopaBrainツール"
+  },
+  "app": {
+    "title": "開発者クイズ",
+    "subtitle": "再現可能な10問のコーディング問題で短く練習します。",
+    "boundaryTitle": "練習の範囲",
+    "boundary": "資格認定、採用評価、人口ランキングではありません。結果は今回の10問だけを示します。",
+    "fact1": "比較できるよう問題と順番は固定です。",
+    "fact2": "回答と結果はこのブラウザ内に残り、分析には送信されません。",
+    "fact3": "公式広告は完了後にのみ要求され、結果を変更しません。"
+  },
+  "start": {
+    "button": "10問を始める"
+  },
+  "quiz": {
+    "progress": "{total}問中{current}問",
+    "choose": "コードを完成または説明する答えを選んでください。",
+    "correct": "正解です。",
+    "incorrect": "不正解です。正解：{answer}",
+    "next": "次へ",
+    "finish": "結果を見る"
+  },
+  "result": {
+    "title": "練習完了",
+    "summary": "{total}問中{correct}問正解",
+    "boundary": "この数はローカルなフィードバックで、職業能力の評価ではありません。",
+    "retry": "もう一度",
+    "share": "練習を共有"
+  },
+  "share": {
+    "text": "10問の開発者クイズを試してください。",
+    "copied": "リンクをコピーしました"
+  },
+  "related": {
+    "title": "練習を続ける",
+    "typing": "タイピング速度",
+    "word": "単語当て"
+  },
+  "head": {
+    "title": "開発者クイズ | DopaBrain",
+    "description": "コーディング & ITクイズ。 登録不要、ブラウザで無料で使えます。"
+  }
+}
