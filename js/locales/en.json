@@ -43,5 +43,10 @@
   "head": {
     "title": "Developer Quiz - 10 Coding Practice Questions | DopaBrain",
     "description": "Practice ten reproducible programming questions covering JavaScript, Python, SQL, HTML, CSS, algorithms, Git and HTTP."
+  },
+  "help": {
+    "title": "What the ten questions cover",
+    "p1": "The set touches JavaScript, Python, SQL, HTML, CSS, algorithms, Git and HTTP. You see the correct answer right after each choice, so a wrong pick tells you at once which topic to look up.",
+    "p2": "The questions and their order never change. Try once without help, note the topics you missed, read about them in the official documentation, and return a few days later to see what stayed with you."
   }
 }

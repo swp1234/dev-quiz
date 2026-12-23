@@ -43,5 +43,10 @@
   "head": {
     "title": "Quiz para Desarrolladores | DopaBrain",
     "description": "Quiz de programación e IT. Gratis en tu navegador y sin registro."
+  },
+  "help": {
+    "title": "Qué temas cubren las diez preguntas",
+    "p1": "Hay preguntas de JavaScript, Python, SQL, HTML, CSS, algoritmos, Git y HTTP. La respuesta correcta aparece justo después de elegir, así que un fallo te dice al momento qué repasar.",
+    "p2": "Las preguntas y su orden no cambian. Hazlas una vez sin ayuda, apunta los temas que fallaste, lee la documentación oficial y vuelve unos días después para ver qué recuerdas."
   }
 }

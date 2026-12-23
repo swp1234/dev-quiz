@@ -43,5 +43,10 @@
   "head": {
     "title": "Geliştirici Quizi | DopaBrain",
     "description": "Kodlama ve BT quizi. Tarayıcıda ücretsiz, kayıt gerekmez."
+  },
+  "help": {
+    "title": "On soruda neler var",
+    "p1": "Sorular JavaScript, Python, SQL, HTML, CSS, algoritmalar, Git ve HTTP konularından. Seçiminizden hemen sonra doğru yanıt görünür; böylece yanlış yaptığınızda hangi konuya bakacağınızı anında öğrenirsiniz.",
+    "p2": "Sorular ve sırası değişmez. Önce yardımsız çözün, kaçırdığınız konuları not edin, resmî belgeleri okuyun ve birkaç gün sonra dönüp aklınızda ne kaldığına bakın."
   }
 }

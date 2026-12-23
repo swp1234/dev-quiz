@@ -43,5 +43,10 @@
   "head": {
     "title": "Kuis Developer | DopaBrain",
     "description": "Kuis coding & IT. Gratis di browser, tanpa mendaftar."
+  },
+  "help": {
+    "title": "Materi dalam sepuluh soal ini",
+    "p1": "Soalnya mencakup JavaScript, Python, SQL, HTML, CSS, algoritma, Git, dan HTTP. Jawaban benar langsung tampil setelah Anda memilih, jadi kesalahan segera menunjukkan topik yang perlu dipelajari.",
+    "p2": "Soal dan urutannya selalu sama. Kerjakan dulu tanpa bantuan, catat topik yang salah, baca dokumentasi resminya, lalu kembali beberapa hari kemudian untuk melihat apa yang masih Anda ingat."
   }
 }

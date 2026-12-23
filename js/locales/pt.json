@@ -43,5 +43,10 @@
   "head": {
     "title": "Quiz do Desenvolvedor | DopaBrain",
     "description": "Quiz de programação e TI. Grátis no navegador e sem cadastro."
+  },
+  "help": {
+    "title": "O que as dez perguntas abordam",
+    "p1": "Há perguntas de JavaScript, Python, SQL, HTML, CSS, algoritmos, Git e HTTP. A resposta certa aparece logo após a escolha, então cada erro mostra na hora o que revisar.",
+    "p2": "As perguntas e a ordem não mudam. Faça uma vez sem consulta, anote os temas que errou, leia a documentação oficial e volte alguns dias depois para ver o que ficou."
   }
 }

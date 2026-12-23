@@ -8,19 +8,8 @@
   <meta name="dateModified" content="2026-09-01">
   <title data-i18n="head.title">Developer Quiz - 10 Coding Practice Questions | DopaBrain</title>
   <link rel="canonical" href="https://dopabrain.com/dev-quiz/">
-  <link rel="alternate" hreflang="ko" href="https://dopabrain.com/dev-quiz/?lang=ko">
-  <link rel="alternate" hreflang="en" href="https://dopabrain.com/dev-quiz/?lang=en">
-  <link rel="alternate" hreflang="zh" href="https://dopabrain.com/dev-quiz/?lang=zh">
-  <link rel="alternate" hreflang="hi" href="https://dopabrain.com/dev-quiz/?lang=hi">
-  <link rel="alternate" hreflang="ru" href="https://dopabrain.com/dev-quiz/?lang=ru">
-  <link rel="alternate" hreflang="ja" href="https://dopabrain.com/dev-quiz/?lang=ja">
-  <link rel="alternate" hreflang="es" href="https://dopabrain.com/dev-quiz/?lang=es">
-  <link rel="alternate" hreflang="pt" href="https://dopabrain.com/dev-quiz/?lang=pt">
-  <link rel="alternate" hreflang="id" href="https://dopabrain.com/dev-quiz/?lang=id">
-  <link rel="alternate" hreflang="tr" href="https://dopabrain.com/dev-quiz/?lang=tr">
-  <link rel="alternate" hreflang="de" href="https://dopabrain.com/dev-quiz/?lang=de">
-  <link rel="alternate" hreflang="fr" href="https://dopabrain.com/dev-quiz/?lang=fr">
-  <link rel="alternate" hreflang="x-default" href="https://dopabrain.com/dev-quiz/">
+<link rel="alternate" hreflang="en" href="https://dopabrain.com/dev-quiz/">
+<link rel="alternate" hreflang="x-default" href="https://dopabrain.com/dev-quiz/">
   <meta property="og:type" content="website"><meta property="og:title" content="Developer Quiz - 10 Coding Questions"><meta property="og:description" content="A short, reproducible browser-based coding practice set."><meta property="og:url" content="https://dopabrain.com/dev-quiz/"><meta property="og:image" content="https://dopabrain.com/portal/img/og/dev-quiz.png">
   <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Developer Quiz"><meta name="twitter:description" content="Practice ten coding questions in your browser.">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Developer Quiz","applicationCategory":"EducationalApplication","description":"A ten-question programming practice activity with local progress.","url":"https://dopabrain.com/dev-quiz/","operatingSystem":"Any","isAccessibleForFree":true,"inLanguage":["ko","en","ja","es","pt","zh","id","tr","de","fr","hi","ru"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DopaBrain","item":"https://dopabrain.com/"},{"@type":"ListItem","position":2,"name":"Developer Quiz","item":"https://dopabrain.com/dev-quiz/"}]}]}</script>
@@ -32,6 +21,7 @@
   <link rel="stylesheet" id="dopabrain-theme-d-css" href="/portal/css/theme-d.css?v=20261223c">
   <link rel="stylesheet" id="dopabrain-domains-css" href="/portal/css/domains.css?v=20261224">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gowun+Batang:wght@700&family=Jua&family=Nanum+Myeongjo:wght@800&family=Gowun+Dodum&display=swap" media="print" onload="this.media='all'">
+<style>.db-help{max-width:640px;margin:32px auto;padding:0 16px;text-align:left;line-height:1.7;font-size:15px;color:inherit}.db-help h2{font-size:18px;line-height:1.4;margin:0 0 8px;color:inherit}.db-help p{margin:0 0 12px;color:inherit}</style>
 </head>
 <body data-dev-quiz-contract="2026-09-01">
   <a class="skip-link" href="#main" data-i18n="common.skip">Skip to quiz</a>
@@ -43,7 +33,8 @@
       <div class="boundary"><strong data-i18n="app.boundaryTitle">Practice boundary</strong><p data-i18n="app.boundary">This is not a certification, hiring assessment or population ranking. The result describes only this ten-question run.</p></div>
       <ul class="facts"><li data-i18n="app.fact1">Questions and order are fixed so attempts are comparable.</li><li data-i18n="app.fact2">Answers and results stay in this browser and are not sent to analytics.</li><li data-i18n="app.fact3">An official ad may be requested only after completion and never changes the result.</li></ul>
       <button class="primary" id="start" data-i18n="start.button">Start 10 questions</button>
-    </section>
+    <section class="db-help" aria-labelledby="help-title"><h2 id="help-title" data-i18n="help.title">What the ten questions cover</h2><p data-i18n="help.p1">The set touches JavaScript, Python, SQL, HTML, CSS, algorithms, Git and HTTP. You see the correct answer right after each choice, so a wrong pick tells you at once which topic to look up.</p><p data-i18n="help.p2">The questions and their order never change. Try once without help, note the topics you missed, read about them in the official documentation, and return a few days later to see what stayed with you.</p></section>
+</section>
     <section class="screen" id="quiz" aria-live="polite">
       <div class="progress"><span id="progress-label"></span><span id="category"></span></div><div class="bar"><span id="bar"></span></div>
       <h2 id="question-title" tabindex="-1"></h2><pre><code id="snippet"></code></pre><div id="choices" class="choices"></div><p id="feedback" class="feedback" role="status"></p><button class="primary hidden" id="next" data-i18n="quiz.next">Next</button>

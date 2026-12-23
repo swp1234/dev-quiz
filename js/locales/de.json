@@ -43,5 +43,10 @@
   "head": {
     "title": "Entwickler-Quiz | DopaBrain",
     "description": "Programmier- & IT-Quiz. Kostenlos im Browser, ohne Anmeldung."
+  },
+  "help": {
+    "title": "Worum es in den zehn Fragen geht",
+    "p1": "Die Fragen behandeln JavaScript, Python, SQL, HTML, CSS, Algorithmen, Git und HTTP. Die richtige Antwort erscheint direkt nach deiner Wahl, sodass du bei einem Fehler sofort weißt, was du nachlesen solltest.",
+    "p2": "Fragen und Reihenfolge bleiben gleich. Löse sie zuerst ohne Hilfe, notiere die verpassten Themen, lies die offizielle Dokumentation und komm nach ein paar Tagen zurück, um zu sehen, was hängen geblieben ist."
   }
 }
