@@ -48,5 +48,24 @@
     "title": "Worum es in den zehn Fragen geht",
     "p1": "Die Fragen behandeln JavaScript, Python, SQL, HTML, CSS, Algorithmen, Git und HTTP. Die richtige Antwort erscheint direkt nach deiner Wahl, sodass du bei einem Fehler sofort weißt, was du nachlesen solltest.",
     "p2": "Fragen und Reihenfolge bleiben gleich. Löse sie zuerst ohne Hilfe, notiere die verpassten Themen, lies die offizielle Dokumentation und komm nach ein paar Tagen zurück, um zu sehen, was hängen geblieben ist."
+  },
+  "review": {
+    "title": "Frage für Frage",
+    "yours": "Deine Antwort: {answer}",
+    "answer": "Richtige Antwort: {answer}",
+    "focus": "Das kannst du nachlesen: {topics}",
+    "perfect": "Alle zehn richtig. Deck jetzt die Notizen ab und erkläre jeden Grund laut.",
+    "why": {
+      "js_length": "length zählt die Elemente im Array. 'a' und 'b' ergeben 2.",
+      "py_set": "Ein Set behält jeden Wert nur einmal. Aus {1, 1, 2} wird {1, 2}, die Länge ist also 2.",
+      "sql_where": "WHERE filtert Zeilen. HAVING filtert die Gruppen aus GROUP BY.",
+      "html_main": "main umschließt den zentralen Inhalt der Seite. head und meta enthalten Angaben zum Dokument, nicht den sichtbaren Inhalt.",
+      "css_axis": "justify-content richtet entlang der Hauptachse aus. Für die Querachse ist align-items da.",
+      "binary_search": "Jeder Vergleich halbiert den Bereich. Bei 1.000 sortierten Elementen reichen etwa zehn Schritte.",
+      "git_branch": "-c legt den Branch an und wechselt gleich dorthin. Das ältere git checkout -b macht dasselbe.",
+      "http_created": "201 heißt, dass eine neue Ressource angelegt wurde. 200 ist ein allgemeiner Erfolg, 204 ein Erfolg ohne Inhalt.",
+      "js_strict": "=== vergleicht Wert und Typ ohne Umwandlung, deshalb ist 1 === '1' false.",
+      "py_tuple": "Die Elemente eines Tupels lassen sich nach dem Anlegen nicht ändern. Sollen sie sich ändern, nimm eine list."
+    }
   }
 }

@@ -48,5 +48,24 @@
     "title": "Materi dalam sepuluh soal ini",
     "p1": "Soalnya mencakup JavaScript, Python, SQL, HTML, CSS, algoritma, Git, dan HTTP. Jawaban benar langsung tampil setelah Anda memilih, jadi kesalahan segera menunjukkan topik yang perlu dipelajari.",
     "p2": "Soal dan urutannya selalu sama. Kerjakan dulu tanpa bantuan, catat topik yang salah, baca dokumentasi resminya, lalu kembali beberapa hari kemudian untuk melihat apa yang masih Anda ingat."
+  },
+  "review": {
+    "title": "Pembahasan tiap soal",
+    "yours": "Jawaban Anda: {answer}",
+    "answer": "Jawaban benar: {answer}",
+    "focus": "Topik untuk dibaca lagi: {topics}",
+    "perfect": "Sepuluh soal benar semua. Sekarang tutup pembahasannya dan jelaskan alasannya dengan kata-kata sendiri.",
+    "why": {
+      "js_length": "length menghitung jumlah item dalam array. 'a' dan 'b' berarti 2.",
+      "py_set": "Set menyimpan setiap nilai satu kali saja. {1, 1, 2} menjadi {1, 2}, jadi panjangnya 2.",
+      "sql_where": "WHERE menyaring baris. HAVING menyaring grup hasil GROUP BY.",
+      "html_main": "main membungkus isi utama halaman. head dan meta berisi informasi dokumen, bukan isi yang terlihat.",
+      "css_axis": "justify-content mengatur posisi di sumbu utama. Sumbu silang diatur align-items.",
+      "binary_search": "Setiap perbandingan memotong rentang jadi setengah. Untuk 1.000 item terurut cukup sekitar sepuluh langkah.",
+      "git_branch": "-c membuat branch lalu langsung pindah ke sana. Sama dengan cara lama, git checkout -b.",
+      "http_created": "201 berarti resource baru telah dibuat. 200 adalah sukses umum, 204 sukses tanpa isi.",
+      "js_strict": "=== membandingkan nilai dan tipe tanpa mengubahnya, jadi 1 === '1' bernilai false.",
+      "py_tuple": "Item dalam tuple tidak bisa diubah setelah dibuat. Kalau perlu diubah, pakai list."
+    }
   }
 }

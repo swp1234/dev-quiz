@@ -48,5 +48,24 @@
     "title": "What the ten questions cover",
     "p1": "The set touches JavaScript, Python, SQL, HTML, CSS, algorithms, Git and HTTP. You see the correct answer right after each choice, so a wrong pick tells you at once which topic to look up.",
     "p2": "The questions and their order never change. Try once without help, note the topics you missed, read about them in the official documentation, and return a few days later to see what stayed with you."
+  },
+  "review": {
+    "title": "Question by question",
+    "yours": "Your answer: {answer}",
+    "answer": "Correct answer: {answer}",
+    "focus": "Look these up next: {topics}",
+    "perfect": "All ten correct. Now cover the notes and explain each reason out loud.",
+    "why": {
+      "js_length": "length counts the items in the array. 'a' and 'b' make 2.",
+      "py_set": "A set keeps each value once, so {1, 1, 2} becomes {1, 2} and its length is 2.",
+      "sql_where": "WHERE filters rows. HAVING filters the groups made by GROUP BY.",
+      "html_main": "main wraps the central content of the page. head and meta hold information about the document, not the visible body.",
+      "css_axis": "justify-content aligns items along the main axis. align-items handles the cross axis.",
+      "binary_search": "Each comparison cuts the range in half. Even 1,000 sorted items take only about ten steps.",
+      "git_branch": "-c creates the branch and moves you to it. It does the same job as the older git checkout -b.",
+      "http_created": "201 means a new resource was created. 200 is a general success, and 204 is a success with no body.",
+      "js_strict": "=== compares value and type without converting them, so 1 === '1' is false.",
+      "py_tuple": "You cannot change the items of a tuple after it is made. Use a list when they need to change."
+    }
   }
 }

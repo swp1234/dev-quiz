@@ -7,3 +7,13 @@
 [data-domain="brain"] .choice.correct { background: #DDF3E5; border-color: #1E7A46; }
 [data-domain="brain"] .choice.wrong { background: #FCE3E0; border-color: #B3261E; }
 [data-domain="brain"] .brand { color: var(--t-ink); }
+
+.review { margin-top: 2rem; }
+.review ol { margin: 1rem 0 0; padding: 0; list-style: none; }
+.review li { padding: 1rem 0 1rem 1rem; border-left: 4px solid #1E7A46; }
+.review li.no { border-left-color: #B3261E; }
+.review li + li { margin-top: .75rem; }
+.review li strong, .review li code { display: block; overflow-wrap: anywhere; }
+.review li code { margin: .4rem 0; white-space: pre-wrap; }
+.review li p { margin: .25rem 0 0; }
+.review li .right { font-weight: 700; }

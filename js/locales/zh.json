@@ -48,5 +48,24 @@
     "title": "这十道题考什么",
     "p1": "题目涉及 JavaScript、Python、SQL、HTML、CSS、算法、Git 和 HTTP。每次选择后都会立即显示正确答案，答错时马上就知道该补哪一块。",
     "p2": "题目和顺序固定不变。先不查资料做一遍，记下答错的主题，去看官方文档，过几天再做一次，就能知道自己真正记住了什么。"
+  },
+  "review": {
+    "title": "逐题解析",
+    "yours": "你的答案：{answer}",
+    "answer": "正确答案：{answer}",
+    "focus": "接下来可以查：{topics}",
+    "perfect": "十题全对。现在遮住解析，试着把每个理由说出来。",
+    "why": {
+      "js_length": "length 统计数组里的元素个数。有 'a' 和 'b' 两个，所以是 2。",
+      "py_set": "集合中相同的值只保留一个，{1, 1, 2} 变成 {1, 2}，长度是 2。",
+      "sql_where": "WHERE 筛选行，HAVING 筛选 GROUP BY 分好的组。",
+      "html_main": "main 包住页面的主要内容。head 和 meta 放的是文档信息，不是正文。",
+      "css_axis": "justify-content 沿主轴对齐，交叉轴由 align-items 负责。",
+      "binary_search": "每比较一次，范围就缩小一半。有序的 1,000 个元素大约十步就能找到。",
+      "git_branch": "-c 会创建分支并直接切换过去，和旧写法 git checkout -b 作用相同。",
+      "http_created": "201 表示已创建新资源。200 是一般的成功，204 是没有正文的成功。",
+      "js_strict": "=== 不做类型转换，同时比较值和类型，所以 1 === '1' 是 false。",
+      "py_tuple": "元组创建后不能修改其中的元素。需要修改时请用 list。"
+    }
   }
 }

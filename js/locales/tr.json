@@ -48,5 +48,24 @@
     "title": "On soruda neler var",
     "p1": "Sorular JavaScript, Python, SQL, HTML, CSS, algoritmalar, Git ve HTTP konularından. Seçiminizden hemen sonra doğru yanıt görünür; böylece yanlış yaptığınızda hangi konuya bakacağınızı anında öğrenirsiniz.",
     "p2": "Sorular ve sırası değişmez. Önce yardımsız çözün, kaçırdığınız konuları not edin, resmî belgeleri okuyun ve birkaç gün sonra dönüp aklınızda ne kaldığına bakın."
+  },
+  "review": {
+    "title": "Soru soru açıklama",
+    "yours": "Yanıtınız: {answer}",
+    "answer": "Doğru yanıt: {answer}",
+    "focus": "Sonra bakılacak konular: {topics}",
+    "perfect": "Onunun da yanıtı doğru. Şimdi açıklamaları kapatıp her nedeni kendi sözlerinizle anlatın.",
+    "why": {
+      "js_length": "length dizideki öğeleri sayar. 'a' ve 'b' ile 2 eder.",
+      "py_set": "Küme her değeri bir kez tutar. {1, 1, 2}, {1, 2} olur ve uzunluğu 2’dir.",
+      "sql_where": "WHERE satırları, HAVING ise GROUP BY ile oluşan grupları süzer.",
+      "html_main": "main sayfanın asıl içeriğini sarar. head ve meta görünen içeriği değil, belge bilgilerini tutar.",
+      "css_axis": "justify-content ana eksende hizalar. Çapraz eksen align-items ile ayarlanır.",
+      "binary_search": "Her karşılaştırma aralığı yarıya indirir. Sıralı 1.000 öğede bile yaklaşık on adım yeter.",
+      "git_branch": "-c dalı oluşturur ve hemen ona geçer. Eski git checkout -b ile aynı işi yapar.",
+      "http_created": "201 yeni bir kaynak oluşturulduğunu bildirir. 200 genel başarı, 204 gövdesiz başarıdır.",
+      "js_strict": "=== dönüştürme yapmadan değeri ve türü karşılaştırır, bu yüzden 1 === '1' false olur.",
+      "py_tuple": "Demet oluşturulduktan sonra öğeleri değiştirilemez. Değişmesi gerekiyorsa list kullanın."
+    }
   }
 }

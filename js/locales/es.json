@@ -48,5 +48,24 @@
     "title": "Qué temas cubren las diez preguntas",
     "p1": "Hay preguntas de JavaScript, Python, SQL, HTML, CSS, algoritmos, Git y HTTP. La respuesta correcta aparece justo después de elegir, así que un fallo te dice al momento qué repasar.",
     "p2": "Las preguntas y su orden no cambian. Hazlas una vez sin ayuda, apunta los temas que fallaste, lee la documentación oficial y vuelve unos días después para ver qué recuerdas."
+  },
+  "review": {
+    "title": "Pregunta por pregunta",
+    "yours": "Tu respuesta: {answer}",
+    "answer": "Respuesta correcta: {answer}",
+    "focus": "Temas para repasar: {topics}",
+    "perfect": "Las diez correctas. Ahora tapa las notas y explica cada motivo en voz alta.",
+    "why": {
+      "js_length": "length cuenta los elementos del array. 'a' y 'b' son 2.",
+      "py_set": "Un set guarda cada valor una sola vez: {1, 1, 2} pasa a ser {1, 2} y su longitud es 2.",
+      "sql_where": "WHERE filtra filas. HAVING filtra los grupos creados con GROUP BY.",
+      "html_main": "main envuelve el contenido central de la página. head y meta guardan datos del documento, no el contenido visible.",
+      "css_axis": "justify-content alinea en el eje principal. Del eje transversal se ocupa align-items.",
+      "binary_search": "Cada comparación reduce el rango a la mitad. Con 1000 elementos ordenados bastan unos diez pasos.",
+      "git_branch": "-c crea la rama y te cambia a ella. Hace lo mismo que el antiguo git checkout -b.",
+      "http_created": "201 indica que se creó un recurso nuevo. 200 es un éxito general y 204 un éxito sin cuerpo.",
+      "js_strict": "=== compara valor y tipo sin convertirlos, por eso 1 === '1' es false.",
+      "py_tuple": "Los elementos de una tupla no se pueden cambiar una vez creada. Si deben cambiar, usa una list."
+    }
   }
 }

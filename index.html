@@ -17,7 +17,7 @@
   <script>(function(){var q=new URLSearchParams(location.search),langs=new Set(['ko','en','ja','es','pt','zh','id','tr','de','fr','hi','ru']),sources=new Set(['fr_dev_quiz_guide']);var c=new URLSearchParams(),l=q.get('lang'),s=q.get('source');if(langs.has(l))c.set('lang',l);if(sources.has(s))c.set('source',s);var search=c.toString()?'?'+c:'';if(location.search!==search||location.hash)history.replaceState(null,'',location.pathname+search)})();</script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-J8GSWM40TV');</script>
-  <link rel="manifest" href="/dev-quiz/manifest.json"><link rel="stylesheet" href="/dev-quiz/css/style.css"><meta name="theme-color" content="#E4EDF2">
+  <link rel="manifest" href="/dev-quiz/manifest.json"><link rel="stylesheet" href="/dev-quiz/css/style.css?v=20261225"><meta name="theme-color" content="#E4EDF2">
   <style>.skip-link{position:absolute;left:-9999px;min-height:44px;min-width:44px;display:inline-flex;align-items:center}.skip-link:focus{left:1rem;top:1rem;background:#fff;color:#000;padding:.7rem;z-index:99}.app-loader{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:#07110c}.app-loader span{width:36px;height:36px;border:3px solid #2b5740;border-top-color:#54e58b;border-radius:50%;animation:spin .7s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.app-loader span{animation:none}}</style>
   <link rel="stylesheet" id="dopabrain-theme-d-css" href="/portal/css/theme-d.css?v=20261223c">
   <link rel="stylesheet" id="dopabrain-domains-css" href="/portal/css/domains.css?v=20261224">
@@ -43,11 +43,12 @@
     <section class="screen" id="result">
       <h2 data-i18n="result.title">Practice complete</h2><p class="result-count" id="result-count"></p><p data-i18n="result.boundary">This count is local feedback, not a professional skill level.</p>
       <div class="actions"><button class="primary" id="retry" data-i18n="result.retry">Try again</button><button class="secondary" id="share" data-i18n="result.share">Share practice</button></div>
+      <section class="review"><h3 data-i18n="review.title">Question by question</h3><p id="review-focus"></p><ol id="review-list"></ol></section>
       <section class="related"><h3 data-i18n="related.title">Continue practicing</h3><div class="related-grid"><a data-target-slug="typing-speed" href="/typing-speed/?lang=en"><span>⌨️</span><strong data-i18n="related.typing">Typing Speed</strong></a><a data-target-slug="word-guess" href="/word-guess/?lang=en"><span>🔤</span><strong data-i18n="related.word">Word Guess</strong></a></div></section>
     </section>
   </main>
   <footer><a href="/portal/tools/" data-i18n="common.back">DopaBrain tools</a><span>© 2026 DopaBrain</span></footer>
-  <script src="/dev-quiz/js/i18n.js" defer></script><script src="/dev-quiz/js/data.js" defer></script><script src="/portal/js/save-share.js?v=2" defer></script><script src="/dev-quiz/js/app.js?v=20261225x" defer></script>
+  <script src="/dev-quiz/js/i18n.js" defer></script><script src="/dev-quiz/js/data.js" defer></script><script src="/portal/js/save-share.js?v=2" defer></script><script src="/dev-quiz/js/app.js?v=20261225y" defer></script>
 <script src="/portal/js/app-head.js" defer></script>
 </body>
 </html>

@@ -48,5 +48,24 @@
     "title": "Ce que couvrent les dix questions",
     "p1": "Les questions portent sur JavaScript, Python, SQL, HTML, CSS, les algorithmes, Git et HTTP. La bonne réponse s’affiche juste après votre choix : une erreur vous indique aussitôt quoi réviser.",
     "p2": "Les questions et leur ordre ne changent pas. Répondez d’abord sans aide, notez les sujets manqués, lisez la documentation officielle, puis revenez quelques jours plus tard pour voir ce que vous avez retenu."
+  },
+  "review": {
+    "title": "Question par question",
+    "yours": "Votre réponse : {answer}",
+    "answer": "Bonne réponse : {answer}",
+    "focus": "À revoir ensuite : {topics}",
+    "perfect": "Dix bonnes réponses sur dix. Cachez maintenant les notes et expliquez chaque raison à voix haute.",
+    "why": {
+      "js_length": "length compte les éléments du tableau. 'a' et 'b' font 2.",
+      "py_set": "Un set garde chaque valeur une seule fois : {1, 1, 2} devient {1, 2}, de longueur 2.",
+      "sql_where": "WHERE filtre les lignes. HAVING filtre les groupes créés par GROUP BY.",
+      "html_main": "main entoure le contenu central de la page. head et meta contiennent des informations sur le document, pas le contenu visible.",
+      "css_axis": "justify-content aligne sur l’axe principal. L’axe secondaire revient à align-items.",
+      "binary_search": "Chaque comparaison divise la plage par deux. Pour 1 000 éléments triés, une dizaine d’étapes suffit.",
+      "git_branch": "-c crée la branche et vous y place aussitôt. L’ancienne commande git checkout -b fait la même chose.",
+      "http_created": "201 signifie qu’une nouvelle ressource a été créée. 200 est un succès général, 204 un succès sans corps.",
+      "js_strict": "=== compare la valeur et le type sans conversion, donc 1 === '1' vaut false.",
+      "py_tuple": "Les éléments d’un tuple ne changent plus après sa création. S’ils doivent changer, prenez une list."
+    }
   }
 }
