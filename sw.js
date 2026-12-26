@@ -1,5 +1,5 @@
-const CACHE='dev-quiz-v11-preview',SCOPE='/dev-quiz/';
+const CACHE='dev-quiz-v12-offline',SCOPE='/dev-quiz/';
 const ASSETS=[SCOPE,`${SCOPE}index.html`,`${SCOPE}css/style.css`,`${SCOPE}js/i18n.js`,`${SCOPE}js/data.js`,`${SCOPE}js/app.js?v=20261225y`,`${SCOPE}manifest.json`,`${SCOPE}icon-192.svg`,`${SCOPE}icon-512.svg`,...['ko','en','ja','es','pt','zh','id','tr','de','fr','hi','ru'].map(l=>`${SCOPE}js/locales/${l}.json`)];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(names=>Promise.all(names.filter(n=>n.startsWith('dev-quiz-')&&n!==CACHE).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==self.location.origin||!u.pathname.startsWith(SCOPE))return;e.respondWith(fetch(e.request).then(r=>{if(r.ok)caches.open(CACHE).then(c=>c.put(e.request,r.clone()));return r}).catch(async()=>(await caches.match(e.request))||caches.match(`${SCOPE}index.html`)))})
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==self.location.origin||!u.pathname.startsWith(SCOPE))return;e.respondWith(fetch(e.request).then(r=>{if(r.ok){const copy=r.clone();caches.open(CACHE).then(c=>c.put(e.request,copy))}return r}).catch(async()=>(await caches.match(e.request))||caches.match(`${SCOPE}index.html`)))})
