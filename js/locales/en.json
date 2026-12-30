@@ -5,67 +5,82 @@
     "back": "DopaBrain tools"
   },
   "app": {
-    "title": "Developer Quiz",
-    "subtitle": "Ten reproducible coding questions for a short practice session.",
-    "boundaryTitle": "Practice boundary",
-    "boundary": "This is not a certification, hiring assessment or population ranking. The result describes only this ten-question run.",
-    "fact1": "Questions and order are fixed so attempts are comparable.",
-    "fact2": "Answers and results stay in this browser and are not sent to analytics.",
-    "fact3": "An official ad may be requested only after completion and never changes the result."
+    "title": "Developer Quiz: what does this code print?",
+    "subtitle": "Ten short snippets. None of them is a typo.",
+    "note": "Just for fun, not a hiring test. Your answers stay in this browser. The link you send carries only your score."
   },
   "start": {
-    "button": "Start 10 questions"
+    "button": "Guess the first one"
+  },
+  "friend": {
+    "intro": "Someone sent you this with {score} out of 10. You get the same ten snippets.",
+    "win": "They got {score}. You got {correct}. Go tell them.",
+    "lose": "They got {score}. You got {correct}. They will hear about it anyway.",
+    "tie": "{score} each. Now argue about which one was unfair."
   },
   "quiz": {
     "progress": "Question {current} of {total}",
-    "choose": "Choose the answer that completes or describes the code.",
-    "correct": "Correct.",
-    "incorrect": "Not quite. Correct answer: {answer}",
+    "choose": "What does it print?",
+    "correct": "Yes.",
+    "incorrect": "No. It prints {answer}",
     "next": "Next",
-    "finish": "See result"
+    "finish": "See my score"
   },
   "result": {
-    "title": "Practice complete",
-    "summary": "{correct} of {total} correct",
-    "boundary": "This count is local feedback, not a professional skill level.",
+    "summary": "{correct} of {total}",
     "retry": "Try again",
-    "share": "Share practice"
+    "share": "Send my score",
+    "back": "Send my score back",
+    "band1": {
+      "title": "\"It works on my machine\"",
+      "text": "The code did what it wanted. Send this to the coworker who says they know JavaScript."
+    },
+    "band2": {
+      "title": "\"Let me check the docs first\"",
+      "text": "You smelled the traps and still stepped in a few. Send this to whoever reviews your pull requests."
+    },
+    "band3": {
+      "title": "\"LGTM, just one comment\"",
+      "text": "You catch most of it before it ships. Send this to the person who merges without reading."
+    },
+    "band4": {
+      "title": "\"I have debugged this at 3 a.m.\"",
+      "text": "Nobody learns these from a book. Send this to the one person who might beat you."
+    }
   },
   "share": {
-    "text": "Try this ten-question developer quiz.",
-    "copied": "Link copied"
+    "text": "What does this code print? 'b' + 'a' + +'a' + 'a'",
+    "copied": "Copied"
   },
   "related": {
-    "title": "Continue practicing",
-    "typing": "Typing Speed",
-    "word": "Word Guess"
+    "title": "More to try",
+    "iq": "Free IQ Test",
+    "typing": "Typing Speed"
   },
   "head": {
-    "title": "Developer Quiz - 10 Coding Practice Questions | DopaBrain",
-    "description": "Practice ten reproducible programming questions covering JavaScript, Python, SQL, HTML, CSS, algorithms, Git and HTTP."
+    "title": "Developer Quiz: What Does This Code Print? 10 Snippets | DopaBrain",
+    "description": "Ten short JavaScript, Python and SQL snippets. None of them is a typo. Guess the output, see why, and send your score to a coworker."
   },
   "help": {
-    "title": "What the ten questions cover",
-    "p1": "The set touches JavaScript, Python, SQL, HTML, CSS, algorithms, Git and HTTP. You see the correct answer right after each choice, so a wrong pick tells you at once which topic to look up.",
-    "p2": "The questions and their order never change. Try once without help, note the topics you missed, read about them in the official documentation, and return a few days later to see what stayed with you."
+    "title": "Why these ten?",
+    "p1": "Each one is valid code that does something people do not expect: numbers that sort like words, a list shared by every call, a return that ends too soon. The reason appears right after each guess.",
+    "p2": "Every output here was checked by running the code in Node.js, Python 3 or SQLite."
   },
   "review": {
-    "title": "Question by question",
-    "yours": "Your answer: {answer}",
-    "answer": "Correct answer: {answer}",
-    "focus": "Look these up next: {topics}",
-    "perfect": "All ten correct. Now cover the notes and explain each reason out loud.",
+    "title": "All ten, with reasons",
+    "yours": "You said {answer}",
+    "answer": "It prints {answer}",
     "why": {
-      "js_length": "length counts the items in the array. 'a' and 'b' make 2.",
-      "py_set": "A set keeps each value once, so {1, 1, 2} becomes {1, 2} and its length is 2.",
-      "sql_where": "WHERE filters rows. HAVING filters the groups made by GROUP BY.",
-      "html_main": "main wraps the central content of the page. head and meta hold information about the document, not the visible body.",
-      "css_axis": "justify-content aligns items along the main axis. align-items handles the cross axis.",
-      "binary_search": "Each comparison cuts the range in half. Even 1,000 sorted items take only about ten steps.",
-      "git_branch": "-c creates the branch and moves you to it. It does the same job as the older git checkout -b.",
-      "http_created": "201 means a new resource was created. 200 is a general success, and 204 is a success with no body.",
-      "js_strict": "=== compares value and type without converting them, so 1 === '1' is false.",
-      "py_tuple": "You cannot change the items of a tuple after it is made. Use a list when they need to change."
+      "js_null": "A bug from the first version of JavaScript in 1995. Fixing it would break old websites, so it stays.",
+      "js_sort": "Without a compare function, sort() turns everything into text. As text, \"10\" comes before \"9\".",
+      "py_round": "Python rounds a half to the nearest even number. 2.5 goes to 2, and 3.5 goes to 4.",
+      "js_banana": "The second + tries to turn 'a' into a number and gets NaN. Glue it all together and you have a banana.",
+      "sql_null": "NULL means unknown. Is one unknown equal to another? Unknown. That is why IS NULL exists.",
+      "py_default": "The default list is made once, when the function is defined. Every call shares the same box.",
+      "js_return": "JavaScript puts a semicolon right after return. The 42 on the next line is never reached.",
+      "js_max": "With no arguments, max() is -Infinity and min() is Infinity. So the biggest is smaller than the smallest.",
+      "py_rows": "* 3 copies the reference, not the list. All three rows are the same list.",
+      "js_parse": "map also passes the index, and parseInt reads it as the number base. '2' in base 1 and '3' in base 2 are not numbers."
     }
   }
 }

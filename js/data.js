@@ -1,12 +1,13 @@
+// Real code only. scripts/verify-dev-quiz-answers.js runs every snippet and compares the output with `answer`.
 window.DEV_QUESTIONS=[
-{id:'js_length',category:'JavaScript',code:"['a', 'b'].length",choices:['1','2','undefined','Error'],answer:1},
-{id:'py_set',category:'Python',code:'len({1, 1, 2})',choices:['1','2','3','Error'],answer:1},
-{id:'sql_where',category:'SQL',code:'SELECT * FROM users ___ active = 1;',choices:['WHERE','HAVING','ORDER BY','JOIN'],answer:0},
-{id:'html_main',category:'HTML',code:'<___>Main article</___>',choices:['main','head','meta','link'],answer:0},
-{id:'css_axis',category:'CSS',code:'.row { display: flex; ___: center; }',choices:['justify-content','font-size','z-index','opacity'],answer:0},
-{id:'binary_search',category:'Algorithms',code:'Binary search time complexity',choices:['O(1)','O(log n)','O(n)','O(n²)'],answer:1},
-{id:'git_branch',category:'Git',code:'Create and switch to branch "feature"',choices:['git switch -c feature','git pull feature','git add feature','git log feature'],answer:0},
-{id:'http_created',category:'HTTP',code:'A resource was created successfully.',choices:['200','201','204','404'],answer:1},
-{id:'js_strict',category:'JavaScript',code:'Strict equality operator',choices:['=','==','===','!='],answer:2},
-{id:'py_tuple',category:'Python',code:'Immutable sequence: (1, 2)',choices:['list','dict','set','tuple'],answer:3}
+{id:'js_null',category:'JavaScript',code:'typeof null',choices:['"null"','"object"','"undefined"'],answer:1},
+{id:'js_sort',category:'JavaScript',code:'[10, 9, 1].sort()',choices:['[1, 9, 10]','[10, 9, 1]','[1, 10, 9]'],answer:2},
+{id:'py_round',category:'Python',code:'round(2.5)',choices:['2','3','2.5'],answer:0},
+{id:'js_banana',category:'JavaScript',code:"'b' + 'a' + +'a' + 'a'",choices:["'baaa'","'baNaNa'",'SyntaxError'],answer:1},
+{id:'sql_null',category:'SQL',code:'SELECT NULL = NULL;',choices:['TRUE','FALSE','NULL'],answer:2},
+{id:'py_default',category:'Python',code:'def add(x, box=[]):\n    box.append(x)\n    return box\n\nadd(1)\nadd(2)',choices:['[2]','[1, 2]','TypeError'],answer:1},
+{id:'js_return',category:'JavaScript',code:'function answer() {\n  return\n    42;\n}\nanswer()',choices:['undefined','42','SyntaxError'],answer:0},
+{id:'js_max',category:'JavaScript',code:'Math.max() < Math.min()',choices:['false','NaN','true'],answer:2},
+{id:'py_rows',category:'Python',code:'rows = [[]] * 3\nrows[0].append(1)\nrows',choices:['[[1], [], []]','[[1], [1], [1]]','[[], [], [], 1]'],answer:1},
+{id:'js_parse',category:'JavaScript',code:"['1', '2', '3'].map(parseInt)",choices:['[1, NaN, NaN]','[1, 2, 3]','[NaN, NaN, NaN]'],answer:0}
 ];

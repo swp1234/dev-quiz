@@ -5,67 +5,82 @@
     "back": "DopaBrain araçları"
   },
   "app": {
-    "title": "Geliştirici Testi",
-    "subtitle": "Kısa bir pratik için tekrarlanabilir on kodlama sorusu.",
-    "boundaryTitle": "Pratik sınırı",
-    "boundary": "Bu bir sertifika, işe alım değerlendirmesi veya sıralama değildir. Sonuç yalnızca bu on soruluk turu açıklar.",
-    "fact1": "Denemeleri karşılaştırmak için sorular ve sıra sabittir.",
-    "fact2": "Yanıtlar ve sonuç bu tarayıcıda kalır, analitiğe gönderilmez.",
-    "fact3": "Resmî reklam yalnızca tamamlandıktan sonra istenebilir ve sonucu değiştirmez."
+    "title": "Geliştirici quizi: bu kod ne yazdırır?",
+    "subtitle": "On kısa kod. Hiçbirinde yazım hatası yok.",
+    "note": "Eğlence için, işe alım testi değil. Cevapların bu tarayıcıda kalır. Gönderdiğin bağlantıda yalnızca puanın olur."
   },
   "start": {
-    "button": "10 soruya başla"
+    "button": "İlkini tahmin et"
+  },
+  "friend": {
+    "intro": "Bunu gönderen kişi 10 soruda {score} doğru yaptı. Sana da aynı on soru gelecek.",
+    "win": "O {score}, sen {correct}. Git söyle.",
+    "lose": "O {score}, sen {correct}. Nasılsa birazdan soracak.",
+    "tie": "İkiniz de {score}. Şimdi hangisinin haksızlık olduğunu tartışma zamanı."
   },
   "quiz": {
     "progress": "{total} sorudan {current}.",
-    "choose": "Kodu tamamlayan veya açıklayan yanıtı seçin.",
-    "correct": "Doğru.",
-    "incorrect": "Doğru değil. Yanıt: {answer}",
+    "choose": "Bu ne yazdırır?",
+    "correct": "Evet.",
+    "incorrect": "Hayır. Çıktı: {answer}",
     "next": "Sonraki",
-    "finish": "Sonucu gör"
+    "finish": "Puanımı gör"
   },
   "result": {
-    "title": "Pratik tamamlandı",
-    "summary": "{total} sorudan {correct} doğru",
-    "boundary": "Bu sayı yerel geri bildirimdir, profesyonel seviye değildir.",
+    "summary": "{total} soruda {correct} doğru",
     "retry": "Tekrar dene",
-    "share": "Pratiği paylaş"
+    "share": "Puanımı gönder",
+    "back": "Kendi puanımla cevap ver",
+    "band1": {
+      "title": "\"Bende çalışıyor\"",
+      "text": "Kod bildiğini okudu. JavaScript bildiğini söyleyen iş arkadaşına gönder."
+    },
+    "band2": {
+      "title": "\"Bir dakika, dokümana bakayım\"",
+      "text": "Tuzakların kokusunu aldın ama birkaçına yine bastın. PR'larını inceleyen kişiye gönder."
+    },
+    "band3": {
+      "title": "\"LGTM, tek bir yorumum var\"",
+      "text": "Çoğunu canlıya çıkmadan yakalarsın. Okumadan merge eden kişiye gönder."
+    },
+    "band4": {
+      "title": "\"Bunu gece 3'te debug etmiştim\"",
+      "text": "Bunlar kitaptan öğrenilmez. Seni geçebilecek tek kişiye gönder."
+    }
   },
   "share": {
-    "text": "Bu on soruluk geliştirici testini deneyin.",
-    "copied": "Bağlantı kopyalandı"
+    "text": "Bu kod ne yazdırır? 'b' + 'a' + +'a' + 'a'",
+    "copied": "Kopyalandı"
   },
   "related": {
-    "title": "Pratiğe devam et",
-    "typing": "Yazma hızı",
-    "word": "Kelime tahmini"
+    "title": "Bunları da dene",
+    "iq": "Hızlı IQ Testi",
+    "typing": "Yazma hızı"
   },
   "head": {
-    "title": "Geliştirici Quizi | DopaBrain",
-    "description": "Kodlama ve BT quizi. Tarayıcıda ücretsiz, kayıt gerekmez."
+    "title": "Geliştirici Quizi: Bu kod ne yazdırır? 10 soru | DopaBrain",
+    "description": "JavaScript, Python ve SQL'den on kısa kod. Hiçbirinde yazım hatası yok. Çıktıyı tahmin et, nedenini gör, puanını bir iş arkadaşına gönder."
   },
   "help": {
-    "title": "On soruda neler var",
-    "p1": "Sorular JavaScript, Python, SQL, HTML, CSS, algoritmalar, Git ve HTTP konularından. Seçiminizden hemen sonra doğru yanıt görünür; böylece yanlış yaptığınızda hangi konuya bakacağınızı anında öğrenirsiniz.",
-    "p2": "Sorular ve sırası değişmez. Önce yardımsız çözün, kaçırdığınız konuları not edin, resmî belgeleri okuyun ve birkaç gün sonra dönüp aklınızda ne kaldığına bakın."
+    "title": "Neden bu on kod?",
+    "p1": "Hepsi geçerli kod ama beklenmedik davranıyor: kelime gibi sıralanan sayılar, her çağrının ortak kullandığı bir liste, fazla erken biten bir return. Nedeni her tahminden hemen sonra çıkar.",
+    "p2": "Buradaki tüm çıktılar, kod Node.js, Python 3 veya SQLite'ta çalıştırılarak kontrol edildi."
   },
   "review": {
-    "title": "Soru soru açıklama",
-    "yours": "Yanıtınız: {answer}",
-    "answer": "Doğru yanıt: {answer}",
-    "focus": "Sonra bakılacak konular: {topics}",
-    "perfect": "Onunun da yanıtı doğru. Şimdi açıklamaları kapatıp her nedeni kendi sözlerinizle anlatın.",
+    "title": "On soru ve nedenleri",
+    "yours": "Senin cevabın: {answer}",
+    "answer": "Gerçek çıktı: {answer}",
     "why": {
-      "js_length": "length dizideki öğeleri sayar. 'a' ve 'b' ile 2 eder.",
-      "py_set": "Küme her değeri bir kez tutar. {1, 1, 2}, {1, 2} olur ve uzunluğu 2’dir.",
-      "sql_where": "WHERE satırları, HAVING ise GROUP BY ile oluşan grupları süzer.",
-      "html_main": "main sayfanın asıl içeriğini sarar. head ve meta görünen içeriği değil, belge bilgilerini tutar.",
-      "css_axis": "justify-content ana eksende hizalar. Çapraz eksen align-items ile ayarlanır.",
-      "binary_search": "Her karşılaştırma aralığı yarıya indirir. Sıralı 1.000 öğede bile yaklaşık on adım yeter.",
-      "git_branch": "-c dalı oluşturur ve hemen ona geçer. Eski git checkout -b ile aynı işi yapar.",
-      "http_created": "201 yeni bir kaynak oluşturulduğunu bildirir. 200 genel başarı, 204 gövdesiz başarıdır.",
-      "js_strict": "=== dönüştürme yapmadan değeri ve türü karşılaştırır, bu yüzden 1 === '1' false olur.",
-      "py_tuple": "Demet oluşturulduktan sonra öğeleri değiştirilemez. Değişmesi gerekiyorsa list kullanın."
+      "js_null": "1995'teki ilk JavaScript sürümünden kalma bir hata. Düzeltilirse eski siteler bozulur, o yüzden duruyor.",
+      "js_sort": "Karşılaştırma fonksiyonu yoksa sort() her şeyi metne çevirir. Metin olarak \"10\", \"9\"dan önce gelir.",
+      "py_round": "Python tam yarımı en yakın çift sayıya yuvarlar. 2.5, 2 olur; 3.5, 4 olur.",
+      "js_banana": "İkinci + işareti 'a'yı sayıya çevirmeye çalışır ve NaN çıkar. Hepsini birleştirince muz (banana) olur.",
+      "sql_null": "NULL, bilinmiyor demek. Bir bilinmeyen diğerine eşit mi? Bilinmiyor. IS NULL bu yüzden var.",
+      "py_default": "Varsayılan liste yalnızca bir kez, fonksiyon tanımlanırken oluşur. Her çağrı aynı listeyi kullanır.",
+      "js_return": "JavaScript, return'ün hemen arkasına noktalı virgül koyar. Alt satırdaki 42'ye hiç ulaşılmaz.",
+      "js_max": "Argüman yoksa max() -Infinity, min() ise Infinity olur. Yani en büyük, en küçükten küçüktür.",
+      "py_rows": "* 3 listeyi değil, referansı kopyalar. Üç satır da aynı listedir.",
+      "js_parse": "map sıra numarasını da gönderir, parseInt bunu sayı tabanı sanır. 1 tabanında '2', 2 tabanında '3' sayı değildir."
     }
   }
 }

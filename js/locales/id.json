@@ -5,67 +5,82 @@
     "back": "Alat DopaBrain"
   },
   "app": {
-    "title": "Kuis Pengembang",
-    "subtitle": "Sepuluh soal kode yang dapat diulang untuk latihan singkat.",
-    "boundaryTitle": "Batas latihan",
-    "boundary": "Ini bukan sertifikasi, penilaian rekrutmen, atau peringkat populasi. Hasil hanya menjelaskan sesi sepuluh soal ini.",
-    "fact1": "Soal dan urutan dibuat tetap agar percobaan dapat dibandingkan.",
-    "fact2": "Jawaban dan hasil tetap di browser ini dan tidak dikirim ke analitik.",
-    "fact3": "Iklan resmi hanya dapat diminta setelah selesai dan tidak pernah mengubah hasil."
+    "title": "Kuis developer: kode ini menghasilkan apa?",
+    "subtitle": "Sepuluh kode pendek. Tidak ada yang salah ketik.",
+    "note": "Hanya untuk seru-seruan, bukan tes kerja. Jawabanmu tetap di browser ini. Tautan yang kamu kirim hanya berisi skor."
   },
   "start": {
-    "button": "Mulai 10 soal"
+    "button": "Tebak kode pertama"
+  },
+  "friend": {
+    "intro": "Pengirimnya benar {score} dari 10. Kamu dapat sepuluh soal yang sama.",
+    "win": "Dia {score}, kamu {correct}. Sana, kasih tahu.",
+    "lose": "Dia {score}, kamu {correct}. Sebentar lagi pasti ditanya.",
+    "tie": "Sama-sama {score}. Sekarang tinggal debat soal mana yang curang."
   },
   "quiz": {
     "progress": "Soal {current} dari {total}",
-    "choose": "Pilih jawaban yang melengkapi atau menjelaskan kode.",
+    "choose": "Hasilnya apa?",
     "correct": "Benar.",
-    "incorrect": "Belum tepat. Jawaban: {answer}",
-    "next": "Berikutnya",
-    "finish": "Lihat hasil"
+    "incorrect": "Bukan. Hasilnya {answer}",
+    "next": "Lanjut",
+    "finish": "Lihat skorku"
   },
   "result": {
-    "title": "Latihan selesai",
-    "summary": "{correct} dari {total} benar",
-    "boundary": "Angka ini adalah umpan balik lokal, bukan tingkat profesional.",
+    "summary": "{correct} dari {total}",
     "retry": "Coba lagi",
-    "share": "Bagikan latihan"
+    "share": "Kirim skorku",
+    "back": "Balas dengan skorku",
+    "band1": {
+      "title": "\"Di laptop saya jalan, kok\"",
+      "text": "Kodenya jalan semaunya sendiri. Kirim ke teman kantor yang katanya jago JavaScript."
+    },
+    "band2": {
+      "title": "\"Bentar, cek dokumentasi dulu\"",
+      "text": "Kamu sudah curiga, tapi tetap kena beberapa jebakan. Kirim ke orang yang biasa me-review PR-mu."
+    },
+    "band3": {
+      "title": "\"LGTM, satu komentar aja\"",
+      "text": "Kebanyakan bug kamu tangkap sebelum rilis. Kirim ke orang yang suka merge tanpa baca."
+    },
+    "band4": {
+      "title": "\"Pernah debug ini jam 3 pagi\"",
+      "text": "Yang begini tidak dipelajari dari buku. Kirim ke satu orang yang mungkin bisa mengalahkanmu."
+    }
   },
   "share": {
-    "text": "Coba kuis pengembang sepuluh soal ini.",
-    "copied": "Tautan disalin"
+    "text": "Kode ini menghasilkan apa? 'b' + 'a' + +'a' + 'a'",
+    "copied": "Tersalin"
   },
   "related": {
-    "title": "Lanjut berlatih",
-    "typing": "Kecepatan mengetik",
-    "word": "Tebak kata"
+    "title": "Coba juga",
+    "iq": "Tes IQ Cepat",
+    "typing": "Kecepatan mengetik"
   },
   "head": {
-    "title": "Kuis Developer | DopaBrain",
-    "description": "Kuis coding & IT. Gratis di browser, tanpa mendaftar."
+    "title": "Kuis developer: kode ini menghasilkan apa? 10 soal | DopaBrain",
+    "description": "Sepuluh potongan kode JavaScript, Python, dan SQL. Tidak ada satu pun yang salah ketik. Tebak hasilnya, lihat alasannya, lalu kirim skormu ke rekan kerja."
   },
   "help": {
-    "title": "Materi dalam sepuluh soal ini",
-    "p1": "Soalnya mencakup JavaScript, Python, SQL, HTML, CSS, algoritma, Git, dan HTTP. Jawaban benar langsung tampil setelah Anda memilih, jadi kesalahan segera menunjukkan topik yang perlu dipelajari.",
-    "p2": "Soal dan urutannya selalu sama. Kerjakan dulu tanpa bantuan, catat topik yang salah, baca dokumentasi resminya, lalu kembali beberapa hari kemudian untuk melihat apa yang masih Anda ingat."
+    "title": "Kenapa sepuluh ini?",
+    "p1": "Semuanya kode yang sah, tapi hasilnya di luar dugaan: angka yang diurutkan seperti kata, list yang dipakai bersama oleh setiap panggilan, return yang selesai terlalu cepat. Alasannya langsung muncul setelah kamu menebak.",
+    "p2": "Semua hasil di sini sudah dicek dengan menjalankan kodenya di Node.js, Python 3, atau SQLite."
   },
   "review": {
-    "title": "Pembahasan tiap soal",
-    "yours": "Jawaban Anda: {answer}",
-    "answer": "Jawaban benar: {answer}",
-    "focus": "Topik untuk dibaca lagi: {topics}",
-    "perfect": "Sepuluh soal benar semua. Sekarang tutup pembahasannya dan jelaskan alasannya dengan kata-kata sendiri.",
+    "title": "Semua soal dan alasannya",
+    "yours": "Jawabanmu: {answer}",
+    "answer": "Hasil sebenarnya: {answer}",
     "why": {
-      "js_length": "length menghitung jumlah item dalam array. 'a' dan 'b' berarti 2.",
-      "py_set": "Set menyimpan setiap nilai satu kali saja. {1, 1, 2} menjadi {1, 2}, jadi panjangnya 2.",
-      "sql_where": "WHERE menyaring baris. HAVING menyaring grup hasil GROUP BY.",
-      "html_main": "main membungkus isi utama halaman. head dan meta berisi informasi dokumen, bukan isi yang terlihat.",
-      "css_axis": "justify-content mengatur posisi di sumbu utama. Sumbu silang diatur align-items.",
-      "binary_search": "Setiap perbandingan memotong rentang jadi setengah. Untuk 1.000 item terurut cukup sekitar sepuluh langkah.",
-      "git_branch": "-c membuat branch lalu langsung pindah ke sana. Sama dengan cara lama, git checkout -b.",
-      "http_created": "201 berarti resource baru telah dibuat. 200 adalah sukses umum, 204 sukses tanpa isi.",
-      "js_strict": "=== membandingkan nilai dan tipe tanpa mengubahnya, jadi 1 === '1' bernilai false.",
-      "py_tuple": "Item dalam tuple tidak bisa diubah setelah dibuat. Kalau perlu diubah, pakai list."
+      "js_null": "Bug dari versi pertama JavaScript tahun 1995. Kalau diperbaiki, situs lama bisa rusak, jadi dibiarkan.",
+      "js_sort": "Tanpa fungsi pembanding, sort() mengubah semuanya jadi teks. Sebagai teks, \"10\" ada sebelum \"9\".",
+      "py_round": "Python membulatkan angka setengah ke bilangan genap terdekat. 2.5 jadi 2, 3.5 jadi 4.",
+      "js_banana": "Tanda + kedua mencoba mengubah 'a' jadi angka dan hasilnya NaN. Gabungkan semuanya, jadilah pisang (banana).",
+      "sql_null": "NULL artinya tidak diketahui. Apakah dua hal yang tidak diketahui itu sama? Tidak diketahui. Karena itu ada IS NULL.",
+      "py_default": "List bawaan hanya dibuat sekali, saat fungsi didefinisikan. Semua panggilan memakai list yang sama.",
+      "js_return": "JavaScript menaruh titik koma tepat setelah return. Angka 42 di baris berikutnya tidak pernah tercapai.",
+      "js_max": "Tanpa argumen, max() adalah -Infinity dan min() adalah Infinity. Jadi yang terbesar lebih kecil dari yang terkecil.",
+      "py_rows": "* 3 menyalin referensi, bukan list-nya. Ketiga baris itu list yang sama.",
+      "js_parse": "map juga mengirim indeks, dan parseInt membacanya sebagai basis bilangan. '2' di basis 1 dan '3' di basis 2 bukan angka."
     }
   }
 }

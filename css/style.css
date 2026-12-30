@@ -17,3 +17,29 @@
 .review li code { margin: .4rem 0; white-space: pre-wrap; }
 .review li p { margin: .25rem 0 0; }
 .review li .right { font-weight: 700; }
+
+.friend, .duel { margin: 0 0 1rem; padding: .8rem 1rem; border-radius: 12px; background: #FFF0B8; color: #242039; font-weight: 700; }
+.dx-intro h1 { font-size: clamp(1.75rem, 7vw, 2.6rem); line-height: 1.2; text-wrap: balance; overflow-wrap: break-word; }
+.teaser { font-size: clamp(1.05rem, 5vw, 1.5rem); min-height: 0; padding: 1.4rem 1rem; margin: 1.2rem 0; text-align: center; }
+.dx-intro .primary { width: 100%; }
+.note { font-size: .875rem; color: var(--muted); }
+#snippet { white-space: pre-wrap; }
+#quiz .choices { grid-template-columns: 1fr; }
+.choice { overflow-wrap: anywhere; }
+.feedback strong, .feedback span { display: block; }
+.feedback span { font-weight: 400; color: var(--text); }
+#quiz .primary { width: 100%; }
+.grid { font-size: clamp(1.1rem, 6vw, 1.6rem); letter-spacing: .1em; line-height: 1.3; margin: .25rem 0 1rem; }
+#band-title { font-size: clamp(1.5rem, 6.5vw, 2.2rem); line-height: 1.25; text-wrap: balance; overflow-wrap: break-word; outline: none; }
+[data-domain="brain"] .note { color: var(--t-muted); }
+[data-domain="brain"] .feedback span { color: var(--t-ink); }
+.teaser code, #snippet, .choice, #review-list code { font-family: Consolas, Menlo, "Roboto Mono", "DejaVu Sans Mono", monospace; }
+.dx-intro h1, #band-title { font-weight: 800; word-break: keep-all; }
+.grid { font-size: clamp(.95rem, 5.2vw, 1.5rem); letter-spacing: 0; white-space: nowrap; }
+[data-domain="brain"] .feedback.ok { color: #1E7A46; }
+[data-domain="brain"] .feedback.no { color: #B3261E; }
+/* theme-d.css paints every button.choice, so the marks need !important. */
+html[data-domain="brain"] body button.choice.correct { background: #DDF3E5 !important; border-color: #1E7A46 !important; color: #14532F !important; opacity: 1 !important; }
+html[data-domain="brain"] body button.choice.wrong { background: #FCE3E0 !important; border-color: #B3261E !important; color: #8C1D18 !important; opacity: 1 !important; }
+.choice.correct::after { content: " ✓"; }
+.choice.wrong::after { content: " ✗"; }

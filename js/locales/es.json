@@ -5,67 +5,82 @@
     "back": "Herramientas DopaBrain"
   },
   "app": {
-    "title": "Quiz para desarrolladores",
-    "subtitle": "Diez preguntas de código reproducibles para una práctica breve.",
-    "boundaryTitle": "Límite de la práctica",
-    "boundary": "No es una certificación, evaluación laboral ni clasificación. El resultado solo describe esta ronda de diez preguntas.",
-    "fact1": "Las preguntas y el orden son fijos para comparar intentos.",
-    "fact2": "Las respuestas y el resultado permanecen en este navegador y no se envían a analítica.",
-    "fact3": "Solo se puede solicitar un anuncio oficial al terminar y nunca cambia el resultado."
+    "title": "Quiz para desarrolladores: ¿qué imprime este código?",
+    "subtitle": "Diez fragmentos cortos. Ninguno tiene erratas.",
+    "note": "Es por diversión, no una prueba de selección. Tus respuestas se quedan en este navegador. El enlace que envías solo lleva tu puntuación."
   },
   "start": {
-    "button": "Empezar 10 preguntas"
+    "button": "Adivinar el primero"
+  },
+  "friend": {
+    "intro": "Te lo manda alguien que acertó {score} de 10. Te tocan los mismos diez.",
+    "win": "{score} para la otra persona, {correct} para ti. Ve a contárselo.",
+    "lose": "{score} para la otra persona, {correct} para ti. Te lo va a preguntar igual.",
+    "tie": "{score} cada uno. Ahora toca discutir cuál era injusta."
   },
   "quiz": {
     "progress": "Pregunta {current} de {total}",
-    "choose": "Elige la respuesta que completa o describe el código.",
-    "correct": "Correcto.",
-    "incorrect": "No es correcto. Respuesta: {answer}",
+    "choose": "¿Qué imprime?",
+    "correct": "Sí.",
+    "incorrect": "No. Imprime {answer}",
     "next": "Siguiente",
-    "finish": "Ver resultado"
+    "finish": "Ver mi puntuación"
   },
   "result": {
-    "title": "Práctica completada",
-    "summary": "{correct} de {total} correctas",
-    "boundary": "Este número es información local, no un nivel profesional.",
-    "retry": "Repetir",
-    "share": "Compartir práctica"
+    "summary": "{correct} de {total}",
+    "retry": "Otra vez",
+    "share": "Enviar mi puntuación",
+    "back": "Responder con mi puntuación",
+    "band1": {
+      "title": "«En mi máquina funciona»",
+      "text": "El código hizo lo que quiso. Mándaselo a quien dice que domina JavaScript."
+    },
+    "band2": {
+      "title": "«Espera, miro la documentación»",
+      "text": "Oliste las trampas y aun así pisaste algunas. Mándaselo a quien revisa tus pull requests."
+    },
+    "band3": {
+      "title": "«LGTM, solo un comentario»",
+      "text": "Pillas casi todo antes de que llegue a producción. Mándaselo a quien hace merge sin leer."
+    },
+    "band4": {
+      "title": "«Esto lo depuré a las 3 de la mañana»",
+      "text": "Esto no se aprende en un libro. Mándaselo a la única persona que podría ganarte."
+    }
   },
   "share": {
-    "text": "Prueba este quiz de diez preguntas para desarrolladores.",
-    "copied": "Enlace copiado"
+    "text": "¿Qué imprime este código? 'b' + 'a' + +'a' + 'a'",
+    "copied": "Copiado"
   },
   "related": {
-    "title": "Seguir practicando",
-    "typing": "Velocidad de escritura",
-    "word": "Adivina la palabra"
+    "title": "Más para probar",
+    "iq": "Prueba Rápida de CI",
+    "typing": "Velocidad de escritura"
   },
   "head": {
-    "title": "Quiz para Desarrolladores | DopaBrain",
-    "description": "Quiz de programación e IT. Gratis en tu navegador y sin registro."
+    "title": "Quiz para desarrolladores: ¿qué imprime este código? 10 preguntas | DopaBrain",
+    "description": "Diez fragmentos cortos de JavaScript, Python y SQL. Ninguno tiene erratas. Adivina la salida, mira el porqué y manda tu puntuación a un colega."
   },
   "help": {
-    "title": "Qué temas cubren las diez preguntas",
-    "p1": "Hay preguntas de JavaScript, Python, SQL, HTML, CSS, algoritmos, Git y HTTP. La respuesta correcta aparece justo después de elegir, así que un fallo te dice al momento qué repasar.",
-    "p2": "Las preguntas y su orden no cambian. Hazlas una vez sin ayuda, apunta los temas que fallaste, lee la documentación oficial y vuelve unos días después para ver qué recuerdas."
+    "title": "¿Por qué estos diez?",
+    "p1": "Todos son código válido que hace algo inesperado: números que se ordenan como palabras, una lista que comparten todas las llamadas, un return que termina antes de tiempo. El motivo aparece justo después de cada respuesta.",
+    "p2": "Todas las salidas se comprobaron ejecutando el código en Node.js, Python 3 o SQLite."
   },
   "review": {
-    "title": "Pregunta por pregunta",
-    "yours": "Tu respuesta: {answer}",
-    "answer": "Respuesta correcta: {answer}",
-    "focus": "Temas para repasar: {topics}",
-    "perfect": "Las diez correctas. Ahora tapa las notas y explica cada motivo en voz alta.",
+    "title": "Las diez, con el porqué",
+    "yours": "Dijiste {answer}",
+    "answer": "Imprime {answer}",
     "why": {
-      "js_length": "length cuenta los elementos del array. 'a' y 'b' son 2.",
-      "py_set": "Un set guarda cada valor una sola vez: {1, 1, 2} pasa a ser {1, 2} y su longitud es 2.",
-      "sql_where": "WHERE filtra filas. HAVING filtra los grupos creados con GROUP BY.",
-      "html_main": "main envuelve el contenido central de la página. head y meta guardan datos del documento, no el contenido visible.",
-      "css_axis": "justify-content alinea en el eje principal. Del eje transversal se ocupa align-items.",
-      "binary_search": "Cada comparación reduce el rango a la mitad. Con 1000 elementos ordenados bastan unos diez pasos.",
-      "git_branch": "-c crea la rama y te cambia a ella. Hace lo mismo que el antiguo git checkout -b.",
-      "http_created": "201 indica que se creó un recurso nuevo. 200 es un éxito general y 204 un éxito sin cuerpo.",
-      "js_strict": "=== compara valor y tipo sin convertirlos, por eso 1 === '1' es false.",
-      "py_tuple": "Los elementos de una tupla no se pueden cambiar una vez creada. Si deben cambiar, usa una list."
+      "js_null": "Un error de la primera versión de JavaScript, de 1995. Arreglarlo rompería webs antiguas, así que ahí sigue.",
+      "js_sort": "Sin función de comparación, sort() lo convierte todo en texto. Como texto, \"10\" va antes que \"9\".",
+      "py_round": "Python redondea las mitades al número par más cercano. 2.5 pasa a 2 y 3.5 pasa a 4.",
+      "js_banana": "El segundo + intenta convertir 'a' en número y sale NaN. Júntalo todo y tienes una banana.",
+      "sql_null": "NULL significa desconocido. ¿Un desconocido es igual a otro? Desconocido. Por eso existe IS NULL.",
+      "py_default": "La lista por defecto se crea una sola vez, al definir la función. Todas las llamadas comparten la misma.",
+      "js_return": "JavaScript pone un punto y coma justo después de return. Nunca se llega al 42 de la línea siguiente.",
+      "js_max": "Sin argumentos, max() es -Infinity y min() es Infinity. Así que el máximo es menor que el mínimo.",
+      "py_rows": "* 3 copia la referencia, no la lista. Las tres filas son la misma lista.",
+      "js_parse": "map también pasa el índice y parseInt lo lee como base. '2' en base 1 y '3' en base 2 no son números."
     }
   }
 }
