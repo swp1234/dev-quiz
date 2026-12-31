@@ -37,7 +37,7 @@ class DevQuiz{
   feedback.replaceChildren(verdict,why);feedback.classList.add(right?'ok':'no');
   $('next').textContent=i18n.t(this.index===this.q.length-1?'quiz.finish':'quiz.next');$('next').classList.remove('hidden');
  }
- next(){if(!this.answered)return;if(++this.index<this.q.length)this.render();else{this.show('result');this.renderResult();$('band-title').focus({preventScroll:true});track('dev_quiz_complete')}}
+ next(){if(!this.answered)return;if(++this.index<this.q.length)this.render();else{this.show('result');this.renderResult();$('band-title').focus({preventScroll:true});track('dev_quiz_complete');if(this.friend!==null)track('dev_quiz_friend_complete')}}
  get band(){const n=this.correct;return n<4?1:n<7?2:n<9?3:4}
  get grid(){return this.q.map((item,i)=>this.picks[i]===item.answer?'🟩':'⬛').join('')}
  renderResult(){

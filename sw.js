@@ -1,5 +1,5 @@
-const CACHE='dev-quiz-v13-output',SCOPE='/dev-quiz/';
-const ASSETS=[SCOPE,`${SCOPE}index.html`,`${SCOPE}css/style.css?v=20261231`,`${SCOPE}js/i18n.js?v=20261231`,`${SCOPE}js/data.js?v=20261231`,`${SCOPE}js/app.js?v=20261231`,`${SCOPE}manifest.json`,`${SCOPE}icon-192.svg`,`${SCOPE}icon-512.svg`,...['ko','en','ja','es','pt','zh','id','tr','de','fr','hi','ru'].map(l=>`${SCOPE}js/locales/${l}.json?v=20261231`)];
+const CACHE='dev-quiz-v14-output',SCOPE='/dev-quiz/';
+const ASSETS=[SCOPE,`${SCOPE}index.html`,`${SCOPE}css/style.css?v=20261231`,`${SCOPE}js/i18n.js?v=20261231`,`${SCOPE}js/data.js?v=20261231`,`${SCOPE}js/app.js?v=20261231b`,`${SCOPE}manifest.json`,`${SCOPE}icon-192.svg`,`${SCOPE}icon-512.svg`,...['ko','en','ja','es','pt','zh','id','tr','de','fr','hi','ru'].map(l=>`${SCOPE}js/locales/${l}.json?v=20261231`)];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(names=>Promise.all(names.filter(n=>n.startsWith('dev-quiz-')&&n!==CACHE).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==self.location.origin||!u.pathname.startsWith(SCOPE))return;e.respondWith(fetch(e.request).then(r=>{if(r.ok){const copy=r.clone();caches.open(CACHE).then(c=>c.put(e.request,copy))}return r}).catch(async()=>(await caches.match(e.request))||caches.match(`${SCOPE}index.html`)))})
